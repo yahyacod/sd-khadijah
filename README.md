@@ -93,10 +93,3 @@ php artisan localize:images --dry-run
 ```
 
 Setelah memeriksa hasilnya, jalankan `php artisan localize:images` untuk mengunduh gambar dan memperbarui referensinya. Perintah ini memerlukan koneksi internet.
-
-## Catatan untuk deployment
-
-- Jangan unggah `.env`, kredensial, database SQLite lokal, atau file export WordPress.
-- File upload dan media yang berada di `storage` tidak disertakan di GitHub. Pindahkan media yang dibutuhkan melalui proses deployment atau penyimpanan file terpisah.
-- Atur `APP_ENV=production`, `APP_DEBUG=false`, `APP_URL`, dan konfigurasi database serta storage produksi pada environment server.
-- Pastikan server web mengarah ke direktori `public` dan akun admin produksi dibuat secara terpisah.
